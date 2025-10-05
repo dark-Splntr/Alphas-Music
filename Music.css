@@ -1,0 +1,75 @@
+.image img{
+    width:500px;
+    height:229px;
+    border-top-left-radius: 10px;
+    border-top-right-radius:10px;
+}
+.main{
+    background-color:rgb(236, 242, 255);
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.housing{
+    background-color: white;
+    width:500px;
+    height:auto;
+    display:flex;
+    flex-direction: column;
+    text-align:center;
+    padding-bottom: 25px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.color{
+    font-family: "Sriracha", cursive;
+    color:rgb(146, 154, 171);
+}
+h2{
+    font-size:2rem;
+    font-family:"Roboto Slab", serif;
+}
+.button img{
+    height: 50px;
+    border-radius: 50%;
+}
+.clickable{
+    background-color: rgb(67, 0, 255);
+    padding-top: 1px;
+    padding-bottom: 1px;
+    margin-left: 55px;
+    margin-right:55px;
+    border-radius: 10px;
+    margin-top:25px;
+    font-family:"Roboto Slab", serif;
+}
+.tool{
+  height: 50px;
+  background-color:rgb(238, 238, 238);
+  padding-top: 10px;
+  padding-bottom: 10px;;
+  margin-left: 55px;
+  margin-right: 55px;
+  padding-left: 15px;
+  border-radius: 10px;
+  align-items:center;
+  display:flex;
+}
+.click{
+    margin-left: 170px;
+}
+.price{
+    margin-left: 10px;
+}
+.white{
+    color:rgb(146, 154, 171);
+}
+.hog{
+    color:white;
+}
+.cog{
+    font-family:"Roboto Slab", serif;
+}
